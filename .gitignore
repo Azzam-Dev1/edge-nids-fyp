@@ -1,0 +1,30 @@
+# Python & Environments
+__pycache__/
+*.py[cod]
+*$py.class
+venv/
+env/
+.env
+
+# Massive Data Files (CRITICAL)
+*.pcap
+*.pcapng
+*.csv
+data/
+benign_pcaps/
+malware_pcaps/
+cic_dos_pcaps/
+cic_friday_pcaps/
+
+# Machine Learning Checkpoints (Only keep the final ones in models/saved/)
+temp_logs_training/
+training_logs/
+
+# Zeek & System Logs
+zeek-logs/
+alerts/*.json
+*.log
+
+# OS Generated
+.DS_Store
+Thumbs.db
