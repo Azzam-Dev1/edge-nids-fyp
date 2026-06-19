@@ -24,7 +24,8 @@ git clone https://github.com/Azzam-Dev1/edge-nids-fyp.git
 cd edge-eta-nids
 
 # 2. Deploy the privileged edge container
-sudo docker compose up --build ```
+sudo docker compose up --build 
+```
 
 ## 📊 Performance Metrics
 Trained against CICIDS-2017 and custom isolated malware lab captures:
