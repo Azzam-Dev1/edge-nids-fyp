@@ -1,0 +1,14 @@
+version: '3.8'
+
+services:
+  eta_defense_node:
+    build: .
+    container_name: eta_edge_sensor
+    restart: unless-stopped
+    # ⚠️ CRITICAL HARDWARE BYPASSES ⚠️
+    network_mode: "host"     # Allows Zeek to see the raw physical eth0 traffic
+    privileged: true         # Grants permission to execute iptables and change interface states
+    # ---------------------------------
+    volumes:
+      # Optional: Maps the container's alerts to the Pi so you can view them without going inside the container
+      - ./alerts:/app/alerts

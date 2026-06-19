@@ -1,0 +1,30 @@
+[Unit]
+Description=Zeek Network Security Monitor
+After=network.target
+Wants=network.target
+
+[Service]
+Type=forking
+User=zeek
+Group=zeek
+ExecStart=/usr/local/zeek/bin/zeekctl deploy
+ExecReload=/usr/local/zeek/bin/zeekctl reload
+ExecStop=/usr/local/zeek/bin/zeekctl stop
+Restart=on-failure
+RestartSec=5
+WorkingDirectory=/usr/local/zeek
+
+# Security settings
+NoNewPrivileges=true
+PrivateTmp=true
+ProtectSystem=strict
+ReadWritePaths=/usr/local/zeek /var/log
+
+# Resource limits for Raspberry Pi
+LimitNOFILE=65536
+LimitNPROC=4096
+MemoryHigh=512M
+MemoryMax=768M
+
+[Install]
+WantedBy=multi-user.target

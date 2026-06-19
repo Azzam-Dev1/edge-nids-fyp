@@ -25,3 +25,16 @@ cd edge-eta-nids
 
 # 2. Deploy the privileged edge container
 sudo docker compose up --build
+
+## 📊 Performance Metrics
+Trained against CICIDS-2017 and custom isolated malware lab captures:
+* **Accuracy:** 94.2% Ensemble Confidence
+* **Inference Latency:** 38ms (Optimized for ARM64)
+* **Memory Footprint:** < 100MB
+
+> 📘 *For a detailed breakdown of our 22 extracted features, training scripts, and ML performance metrics, please see our [Machine Learning Pipeline Documentation](docs/ML_PIPELINE.md).*
+
+## 💻 Tech Stack
+* **Networking:** Zeek, Cisco IOS, `iptables`, SPAN/Promiscuous Mode
+* **Machine Learning:** Scikit-Learn, XGBoost, Pandas
+* **Backend & UI:** Python 3.10, Streamlit, Docker
