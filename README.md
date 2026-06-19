@@ -33,7 +33,7 @@ Trained against CICIDS-2017 and custom isolated malware lab captures:
 * **Inference Latency:** 38ms (Optimized for ARM64)
 * **Memory Footprint:** < 100MB
 
-> 📘 *For a detailed breakdown of our 22 extracted features, training scripts, and ML performance metrics, please see our [Machine Learning Pipeline Documentation](docs/ML_PIPELINE.md).*
+> 📘 *For a detailed breakdown of our 22 extracted features, training scripts, and ML performance metrics, please see our [Machine Learning Pipeline Documentation](docs/MODEL_TRAINING-GUIDE.md).*
 
 ## 💻 Tech Stack
 * **Networking:** Zeek, Cisco IOS, `iptables`, SPAN/Promiscuous Mode
